@@ -84,3 +84,4 @@ Sources are given where there is one. "General knowledge" means no source was ch
 
 - [ ] Name of the lab ("Human Behaviour and Evolution Lab (EvoCo)", from the presentation) and the "High Quality" recognition.
 - [ ] CODEC's A1 classification ("the top category for research groups in Colombia"): confirm the source (Minciencias ranking) and that it is still current.
+- [ ] NIKO chatbot link (contact page): works in Zen in a private window, so the earlier "javascripterror" came from a browser extension (probably uBlock Origin), not from the chat itself. Ask Ian (ISHE webmaster) to tell us if the chat address changes.
